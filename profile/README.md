@@ -9,11 +9,9 @@ Nous concevons des outils destinés à un usage professionnel, avec une attentio
 
 Nous adoptons un modèle hybride :
 
-accès au code source,
-
-restriction temporaire de certains usages commerciaux,
-
-bascule vers une licence libre forte après un délai défini.
+- accès au code source,
+- restriction temporaire de certains usages commerciaux,
+- bascule vers une licence libre forte après un délai défini.
 
 Ce choix vise à garantir une rémunération équitable du travail de développement tout en contribuant, à terme, à l’écosystème du logiciel libre.
 
